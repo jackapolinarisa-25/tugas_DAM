@@ -7,8 +7,8 @@ Dosen: Dr. I Gede Totok Suryawan, S.Kom., M.T. · @igets.suryawan
 - **Nama:** Apolinarisa Jack Herment
 - **NIM:** 2501010333
 - **Email:** jackapolinarisa@gmail.com
-- **Program Studi:** Informatika — INSTIKI
-- **Mata Kuliah:** BIFP-243 Akuisisi dan Manajemen Data
+- **Program Studi:** Informatika MDA
+- **Mata Kuliah:**  Akuisisi dan Manajemen Data
 
 > Seluruh data dalam proyek ini adalah **data contoh fiktif** untuk praktikum dan tidak memuat data pribadi pengunjung.
 
