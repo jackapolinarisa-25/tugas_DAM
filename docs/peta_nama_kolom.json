@@ -1,0 +1,12 @@
+{
+  "id_tiket": "id_tiket",
+  "tanggal_event": "tanggal_event",
+  "nama_event": "nama_event",
+  "kabupaten": "kabupaten",
+  "jenis_tiket": "jenis_tiket",
+  "asal_pengunjung": "asal_pengunjung",
+  "jumlah_tiket": "jumlah_tiket",
+  "harga_satuan": "harga_satuan",
+  "durasi_menit": "durasi_menit",
+  "komentar": "komentar"
+}

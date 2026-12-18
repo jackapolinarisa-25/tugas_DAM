@@ -1,0 +1,38 @@
+{
+  "judul": "Dataset Event Budaya Bali Hasil Praktikum BIFP-243",
+  "deskripsi": "Dataset transaksi tiket dan ulasan pengunjung event budaya di Bali (Badung, Denpasar, Gianyar) untuk keperluan praktikum Akuisisi dan Manajemen Data.",
+  "versi": "1.0.0",
+  "penanggung_jawab": {
+    "nama": "Apolinarisa Jack Herment",
+    "nim": "2501010333",
+    "email": "jackapolinarisa@gmail.com"
+  },
+  "institusi": "INSTIKI - Program Studi Informatika",
+  "sumber_data": [
+    {
+      "nama": "Dataset Praktikum Event Budaya BIFP-243 (event_budaya_bersih)",
+      "url": "-",
+      "metode": "data praktikum dari dosen pengampu",
+      "lisensi": "CC BY 4.0"
+    }
+  ],
+  "periode_cakupan": {
+    "mulai": "2026-01-03",
+    "selesai": "2026-11-06"
+  },
+  "jumlah_record": 150,
+  "jumlah_kolom": 10,
+  "format_berkas": [
+    "csv"
+  ],
+  "lisensi_dataset": "CC BY-NC 4.0",
+  "berisi_data_pribadi": false,
+  "tindakan_privasi": "Data tidak memuat nama, nomor telepon, atau identitas pribadi pembeli tiket.",
+  "batasan_penggunaan": "Kolom jenis_tiket dan asal_pengunjung masih memiliki variasi penulisan sehingga perlu normalisasi sebelum agregasi.",
+  "waktu_pembuatan": "2026-12-18T00:00:48",
+  "berkas": "data/processed/dataset_event_budaya_v1.0.0.csv",
+  "checksum_sha256": "e4b520d74f8d53e787a586649036be2fee2a9f8c8e7f18f3903aa3b7f2f6c44a",
+  "data_dictionary": "docs/data_dictionary.csv",
+  "peta_nama_kolom": "docs/peta_nama_kolom.json",
+  "cara_sitasi": "Herment, A. J. (2026). Dataset Event Budaya Bali Praktikum BIFP-243, versi 1.0.0. INSTIKI."
+}

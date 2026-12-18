@@ -1,0 +1,11 @@
+nama_kolom,tipe_data,satuan,definisi,rentang_nilai,contoh_nilai,n_missing,pct_missing,n_unik,wajib_isi,sumber_kolom
+id_tiket,object,-,Identitas unik setiap tiket atau transaksi pembelian event budaya,"TK1000, TK1001, TK1002, TK1003, TK1004 ...",TK1000,0,0.0,150,True,mentah
+tanggal_event,object,tanggal,Tanggal pelaksanaan event budaya (terdapat variasi format YYYY-MM-DD dan DD/MM/YYYY),"2026-08-01 00:00:00, 2026-04-02 00:00:00, 2026-05-03 00:00:00, 2026-06-24 00:00:00, 2026-05-05 00:00:00 ...",2026-08-01 00:00:00,0,0.0,122,True,mentah
+nama_event,object,-,Nama acara atau festival budaya di Bali,"Festival Seni Badung, Festival Layang-Layang, Ubud Writers Festival, Pesta Kesenian Bali, Sanur Village Festival",Festival Seni Badung,0,0.0,5,True,mentah
+kabupaten,object,-,"Kabupaten atau kota lokasi penyelenggaraan event (Badung, Denpasar, Gianyar)","Badung, Denpasar, Gianyar",Badung,0,0.0,3,True,mentah
+jenis_tiket,object,-,"Kategori kelas tiket yang dibeli pengunjung (masih perlu normalisasi ejaan, misal VIP/Reguler/Student)","VIP, REGULER, vip, Reguler, Student ...",VIP,0,0.0,8,True,mentah
+asal_pengunjung,object,-,Asal pengunjung event (masih perlu normalisasi ejaan antara Domestik dan Mancanegara/Turis Asing/WNA),"Turis Asing, domestik, WNA, Domestik, Mancanegara ...",Turis Asing,0,0.0,6,True,mentah
+jumlah_tiket,int64,tiket,Jumlah tiket yang dibeli dalam satu transaksi,1 - 8,8,0,0.0,8,True,mentah
+harga_satuan,int64,IDR,Harga satuan per tiket dalam Rupiah,50000 - 250000,75000,0,0.0,4,True,mentah
+durasi_menit,int64,menit,Lama durasi acara atau kunjungan event dalam menit,50 - 237,229,0,0.0,105,True,mentah
+komentar,object,-,Teks komentar atau ulasan pengunjung mengenai pelaksanaan event,"Harga tiket pelajar sangat membantu., Sound system kurang jelas :(, Pertunjukannya KEREN!!! wajib nonton lagi., Tempat duduk penuh, panas sekali...,  antrean panjang, tapi tarian Legong memukau ",Harga tiket pelajar sangat membantu.,0,0.0,5,True,mentah
